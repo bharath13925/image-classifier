@@ -1,0 +1,20 @@
+# Python virtual environment
+env/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Uploaded images
+uploads/*
+
+# OS files
+.DS_Store
+
+# Large model files (optional)
+*.keras
+*.h5
